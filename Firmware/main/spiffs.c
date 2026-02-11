@@ -134,10 +134,10 @@ esp_err_t spiffs_write(char *fname, uint8_t *buffer, uint32_t len)
     struct stat st;
 	
     /* Check if file exists and remove */
-    if(stat(fname, &st) == 0)
+	if(stat(fname, &st) == 0)
 	{
-        /* Delete it if it exists */
-        unlink(psram_file);
+		/* Delete it if it exists */
+		unlink(fname);
 		
 #if 0
 		/* do SPIFFS garbage collection (not available in V4.4.2) */

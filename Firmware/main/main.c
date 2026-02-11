@@ -12,6 +12,7 @@
 #include "wifi.h"
 #include "adc_c3.h"
 #include "sercmd.h"
+#include "web.h"
 
 #define LED_PIN 10
 
@@ -165,6 +166,10 @@ void app_main(void)
 	{
 		ESP_LOGI(TAG, "WiFi Running");
 		blink_period = 100;
+		if(web_init() == ESP_OK)
+			ESP_LOGI(TAG, "Web UI Running");
+		else
+			ESP_LOGW(TAG, "Web UI failed to start");
 	}
 	else
 		ESP_LOGE(TAG, "WiFi Init Failed");

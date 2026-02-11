@@ -1,2 +1,7 @@
 
 *.zip
+
+# Gateware build artifacts (RGB_Control)
+Gateware/RGB_Control/top.json
+Gateware/RGB_Control/top.asc
+Gateware/RGB_Control/rgb_control.bin

@@ -1,2 +1,3 @@
-# never add the build dir
+# never add the build dirs
 build
+build-c3

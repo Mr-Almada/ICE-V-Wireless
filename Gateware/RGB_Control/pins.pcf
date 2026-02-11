@@ -1,0 +1,15 @@
+###############################################################################
+# ICE-V Wireless RGB Control PCF
+###############################################################################
+
+# RGB LED
+set_io RGB0 39
+set_io RGB1 40
+set_io RGB2 41
+
+# ESP32C3 SPI interface
+set_io SPI_MISO 14
+set_io SPI_SCLK 15
+set_io SPI_CSL 16
+set_io SPI_MOSI 17
+
